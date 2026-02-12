@@ -86,9 +86,8 @@ An LED indicates whether terminal mode is active.
 
 ## Project Structure
 
-arduino-copy-paste-btn/
-
 ```
+arduino-copy-paste-btn/
 │  
 ├── arduino/  
 │   └── main 
